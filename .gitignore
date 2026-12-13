@@ -1,0 +1,17 @@
+# Результаты сборки
+/build/
+/dist/
+__pycache__/
+*.pyc
+
+# Локальные настройки
+.idea/
+.vscode/
+*.iml
+
+# Секреты
+.env
+
+# Системные
+.DS_Store
+Thumbs.db
